@@ -1,0 +1,12 @@
+# Java compiled files
+*.class
+bin/
+
+# Build directories
+target/
+
+# Temporary files
+*.log
+
+# VS Code local settings
+.vscode/
